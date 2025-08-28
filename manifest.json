@@ -1,0 +1,18 @@
+{
+	"manifest_version": 1,
+	"name": "betterSIAMIK",
+	"version": "1.0",
+
+	"description": "Restyles SIAMIK (Sistem Informasi Akademik), the Academic Information System, for Universitas Pembangunan Nasional \"Veteran\" Jawa Timur",
+
+	"icons": {
+		"48": "icons/border-48.png"
+	},
+
+	"content_scripts": [
+		{
+			"matches": ["*://*.mozilla.org/*"],
+			"js": ["borderify.js"]
+		}
+	]
+}
